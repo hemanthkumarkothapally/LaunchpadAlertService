@@ -1,0 +1,2 @@
+ID,title,description
+IncidentCreated,New Incident: {{title}},A new incident has been assigned to you: {{description}}
